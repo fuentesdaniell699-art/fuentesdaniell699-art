@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datos Importantes</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+
+        <nav class="nav">
+
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+                <i class="fas fa-times"></i>
+            </div>
+
+            <ul class="nav-list">
+
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="noticias.html" class="nav-link">Noticias</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="novedades.html" class="nav-link">Novedades</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="datos.html" class="nav-link active">Datos importantes</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+</header>
+
+<section class="hero">
+
+    <div class="container">
+
+        <h2 class="h2-sub">
+            <span class="fil">D</span>atos
+        </h2>
+
+        <h1 class="head">Importantes</h1>
+
+        <div class="he-des">
+            <h5>Curiosidades y récords del fútbol</h5>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="dis-sto">
+
+    <div class="container">
+
+        <div class="res-info">
+
+            <div>
+                <img src="images/16.jpg" alt="">
+            </div>
+
+            <div class="res-des pad-rig">
+
+                <div class="global">
+
+                    <h2 class="h2-sub">
+                        <span class="fil">R</span>écords
+                    </h2>
+
+                    <h1 class="head hea-dark">
+                        Grandes logros
+                    </h1>
+
+                    <div class="circle">
+                        <i class="fas fa-circle"></i>
+                    </div>
+
+                </div>
+
+                <p>
+                    El fútbol ha dejado grandes récords en la historia,
+                    como el jugador con más goles, los equipos con más
+                    títulos internacionales y los partidos con mayor
+                    asistencia de aficionados.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="taste bt">
+
+    <div class="container">
+
+        <div class="global">
+
+            <h2 class="h2-sub">
+                <span class="fil"></span>
+            </h2>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="disco">
+
+    <div class="container">
+
+        <div class="res-info">
+
+            <div class="res-des">
+
+                <div class="global">
+
+                    <h2 class="h2-sub">
+                        <span class="fil">C</span>uriosidades
+                    </h2>
+
+                    <h1 class="head hea-dark">
+                        Historia del fútbol
+                    </h1>
+
+                    <div class="circle">
+                        <i class="fas fa-circle"></i>
+                    </div>
+
+                </div>
+
+                <p>
+                    Un dato curioso del fútbol es que el balón utilizado
+                    en los primeros partidos oficiales era fabricado con
+                    cuero natural y tenía un peso mucho mayor que los
+                    balones modernos utilizados actualmente.
+                </p>
+
+            </div>
+
+            <div class="image-group pad-rig">
+
+                <img src="images/17.jpg" alt="">
+                <img src="images/18.jpg" alt="">
+               
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="container">
+
+        <div class="res-info">
+
+            <div class="image-group">
+
+                <img src="images/19.jpg" alt="">
+                <img src="images/20.jpg" alt="">
+
+            </div>
+
+            <div class="res-des pad-rig">
+
+                <div class="global">
+
+                    <h2 class="h2-sub">
+                        <span class="fil">T</span>ítulos
+                    </h2>
+
+                    <h1 class="head hea-dark">
+                        Competiciones famosas
+                    </h1>
+
+                    <div class="circle">
+                        <i class="fas fa-circle"></i>
+                    </div>
+
+                </div>
+
+                <p>
+                    Entre las competiciones más importantes del fútbol
+                    destacan la Copa Mundial de la FIFA, la UEFA Champions
+                    League, la Copa América y la Eurocopa.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-content">
+
+            <div class="footer-content-about">
+
+                <h4>Datos del fútbol</h4>
+
+                <div class="circle">
+                    <i class="fas fa-circle"></i>
+                </div>
+
+                <p>
+                    El fútbol es considerado el deporte más popular del
+                    mundo y cuenta con millones de aficionados en todos
+                    los continentes.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script>
+
+const selectElement = function(element) {
+    return document.querySelector(element);
+}
+
+let menuToggle = selectElement('.menu-toggle');
+let body = selectElement('body');
+
+menuToggle.addEventListener('click', function(){
+    body.classList.toggle('open');
+})
+
+</script>
+
+</body>
+</html>
+```

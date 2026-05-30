@@ -1,0 +1,136 @@
+<!DOCTYPE html> 
+<html lang="es">
+     <head> 
+        <meta charset="UTF-8"> 
+        <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Noticias</title> 
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css"> 
+         <link rel="stylesheet" href="css/style.css"> 
+        </head> 
+        <body>
+             <header>
+                 <div class="container">
+                     <nav class="nav"> <div class="menu-toggle">
+                         <i class="fas fa-bars"></i> 
+                         <i class="fas fa-times"></i>
+                         </div> <ul class="nav-list">
+                             <li class="nav-item">
+                                 <a href="index.html" class="nav-link">Inicio</a>
+                                 </li>
+                                  <li class="nav-item">
+                                     <a href="noticias.html" class="nav-link active">Noticias</a> 
+                                    </li>
+                                     <li class="nav-item"> 
+                                        <a href="novedades.html" class="nav-link">Novedades</a> 
+                                    </li> <li class="nav-item">
+                                         <a href="datos.html" class="nav-link">Datos importantes</a>
+                                         </li>
+                                         </ul> 
+                                        </nav> 
+                                    </div>
+                                 </header>
+                                  <section class="hero">
+                                     <div class="container">
+                                         <h2 class="h2-sub">
+                                             <span class="fil">Ú</span>ltimas
+                                             </h2>
+                                              <h1 class="head">Noticias</h1>
+                                               <div class="he-des">
+                                                 <h5>Todo sobre el fútbol mundial</h5>
+                                                 </div> 
+                                                </div> 
+                                            </section> 
+                                            <section class="dis-sto"> <div class="container">
+                                                <div class="res-info">
+                                                     <div> 
+                                                        <img src="images/10.jpg" alt="">
+                                                     </div>
+                                                      <div class="res-des pad-rig">
+                                                         <div class="global"> 
+                                                            <h2 class="h2-sub">
+                                                                 <span class="fil">N</span>oticia
+                                                                 </h2>
+                                                                  <h1 class="head hea-dark"> 
+                                                                    Champions League
+                                                                 </h1>
+                                                                  <div class="circle">
+                                                                     <i class="fas fa-circle"></i>
+                                                                     </div> 
+                                                                    </div>
+                                                                     <p> 
+                                                                        La UEFA Champions League continúa siendo uno
+                                                                         de los torneos más importantes del fútbol 
+                                                                         mundial, reuniendo a los mejores equipos de
+                                                                          Europa en partidos llenos de emoción y 
+                                                                          grandes jugadas.
+                                                                         </p>
+                                                                         </div>
+                                                                         </div> 
+                                                                        </div>
+                                                                     </section>
+                                                                      <section class="taste bt"> 
+                                                                        <div class="container">
+                                                                             <div class="global"> 
+                                                                                <h2 class="h2-sub">
+                                                                                     <span class="fil"></span>
+                                                                                     </h2>
+                                                                                     </div>
+                                                                                     </div> 
+                                                                                    </section> 
+                                                                                    <section class="disco"> 
+                                                                                        <div class="container">
+                                                                                             <div class="res-info"> 
+                                                                                                <div class="res-des"> 
+                                                                                                    <div class="global">
+                                                                                                         <h2 class="h2-sub">
+                                                                                                             <span class="fil">R</span>esultados
+                                                                                                             </h2>
+                                                                                                              <h1 class="head hea-dark"> Grandes encuentros
+                                                                                                                 </h1>
+                                                                                                                  <div class="circle"> 
+                                                                                                                    <i class="fas fa-circle"></i> 
+                                                                                                                </div> 
+                                                                                                            </div>
+                                                                                                             <p>
+                                                                                                                 Los aficionados disfrutan cada semana 
+                                                                                                                 de partidos emocionantes en diferentes 
+                                                                                                                 ligas del mundo como La Liga, Premier League 
+                                                                                                                 y Serie A. 
+                                                                                                                </p> 
+                                                                                                            </div> 
+                                                                                                            <div class="image-group pad-rig">
+                                                                                                                 <img src="images/11.jpg" alt=""> 
+                                                                                                                     <img src="images/12.jpg" alt=""> 
+                                                                                                                </div> 
+                                                                                                            </div>
+                                                                                                         </div>
+                                                                                                         </section> 
+                                                                                                         <footer> 
+                                                                                                            <div class="container"> 
+                                                                                                                <div class="footer-content"> 
+                                                                                                                    <div class="footer-content-about">
+                                                                                                                         <h4>Noticias deportivas</h4> 
+                                                                                                                         <div class="circle"> 
+                                                                                                                            <i class="fas fa-circle"></i>
+                                                                                                                         </div>
+                                                                                                                          <p>
+                                                                                                                             Mantente informado con las últimas noticias 
+                                                                                                                             del fútbol, resultados de partidos, fichajes 
+                                                                                                                             y competencias más importantes del mundo.
+                                                                                                                             </p>
+                                                                                                                             </div> 
+                                                                                                                            </div>
+                                                                                                                         </div>
+                                                                                                                         </footer> 
+                                                                                                                         <script> 
+                                                                                                                         const selectElement = function(element) { 
+                                                                                                                            return document.querySelector(element);
+                                                                                                                             }
+                                                                                                                              let menuToggle = selectElement('.menu-toggle');
+                                                                                                                              let body = selectElement('body');
+                                                                                                                               menuToggle.addEventListener('click', function(){
+                                                                                                                                 body.classList.toggle('open');
+                                                                                                                                  }) 
+                                                                                                                                  </script> 
+                                                                                                                                  </body> </html>
